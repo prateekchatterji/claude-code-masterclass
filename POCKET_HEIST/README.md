@@ -17,3 +17,5 @@ npm run dev
 ```
 
 Open [http://localhost:3000](http://localhost:3000) to view the app.
+- [x] Section 1 — Getting Started & Starter Project Setup
+
